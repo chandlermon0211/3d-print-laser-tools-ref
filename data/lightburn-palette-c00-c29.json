@@ -1,0 +1,38 @@
+{
+  "description": "Official 30-layer LightBurn RGB palette (C00-C29) for generating 1:1 mm laser test grids with one unique color layer per cell.",
+  "interactiveGenerator": "https://homefabguide.com/tools/lightburn-test-grid-generator/",
+  "reserved": {
+    "C00": { "hex": "#000000", "role": "Engraved axis labels and text" },
+    "C01": { "hex": "#0000ff", "role": "Outer cutout border frame" }
+  },
+  "cellLayers": [
+    { "id": "C02", "hex": "#ff0000" },
+    { "id": "C03", "hex": "#00e000" },
+    { "id": "C04", "hex": "#d0d000" },
+    { "id": "C05", "hex": "#ff8000" },
+    { "id": "C06", "hex": "#00e0e0" },
+    { "id": "C07", "hex": "#ff00ff" },
+    { "id": "C08", "hex": "#b4b4b4" },
+    { "id": "C09", "hex": "#0000a0" },
+    { "id": "C10", "hex": "#a00000" },
+    { "id": "C11", "hex": "#00a000" },
+    { "id": "C12", "hex": "#a0a000" },
+    { "id": "C13", "hex": "#c08000" },
+    { "id": "C14", "hex": "#00a0ff" },
+    { "id": "C15", "hex": "#a000a0" },
+    { "id": "C16", "hex": "#808080" },
+    { "id": "C17", "hex": "#7d87b9" },
+    { "id": "C18", "hex": "#bb7784" },
+    { "id": "C19", "hex": "#4a6fe3" },
+    { "id": "C20", "hex": "#d33f6a" },
+    { "id": "C21", "hex": "#8cd78c" },
+    { "id": "C22", "hex": "#f0b98d" },
+    { "id": "C23", "hex": "#f6c4e1" },
+    { "id": "C24", "hex": "#fa9ed4" },
+    { "id": "C25", "hex": "#500a78" },
+    { "id": "C26", "hex": "#b45a00" },
+    { "id": "C27", "hex": "#004754" },
+    { "id": "C28", "hex": "#86fa88" },
+    { "id": "C29", "hex": "#ffdb66" }
+  ]
+}

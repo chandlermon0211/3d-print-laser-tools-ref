@@ -1,0 +1,22 @@
+{
+  "name": "3d-print-laser-tools-ref",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript helpers and TDS-referenced tables for FDM 3D printing (.gcode/.3mf header parsing, MVS speed math, filament drying) and LightBurn C00-C29 color palettes.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "3d-printing",
+    "gcode",
+    "3mf",
+    "orcaslicer",
+    "bambu-studio",
+    "prusaslicer",
+    "lightburn",
+    "laser-cutting",
+    "filament-drying"
+  ],
+  "homepage": "https://homefabguide.com/tools/",
+  "license": "MIT"
+}
