@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="76mm" height="72mm" viewBox="0 0 76 72">
+  <!-- Generated with HomeFab Guide LightBurn Palette (https://homefabguide.com/tools/lightburn-test-grid-generator/) -->
+  <!-- C00 (#000000): Engraved Labels | C01 (#0000ff): Outer Cutout Border | C02-C26: Unique Per-Cell Layers -->
+  <rect x="0.5" y="0.5" width="75" height="71" rx="1.5" fill="none" stroke="#0000ff" stroke-width="0.25"/>
+  <text x="46.0" y="5.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="3.2" fill="#000000">Power % (20% - 60%) | mm/min</text>
+  <text x="26.0" y="12.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.8" fill="#000000">20%</text>
+  <text x="36.0" y="12.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.8" fill="#000000">30%</text>
+  <text x="46.0" y="12.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.8" fill="#000000">40%</text>
+  <text x="56.0" y="12.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.8" fill="#000000">50%</text>
+  <text x="66.0" y="12.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.8" fill="#000000">60%</text>
+  <text x="19.5" y="23.0" text-anchor="end" font-family="Arial, sans-serif" font-size="2.7" fill="#000000">4000</text>
+  <rect x="22.0" y="18.0" width="8" height="8" fill="none" stroke="#ff0000" stroke-width="0.3" data-layer="C02" data-speed="4000" data-power="20"/>
+  <rect x="32.0" y="18.0" width="8" height="8" fill="none" stroke="#00e000" stroke-width="0.3" data-layer="C03" data-speed="4000" data-power="30"/>
+  <rect x="42.0" y="18.0" width="8" height="8" fill="none" stroke="#d0d000" stroke-width="0.3" data-layer="C04" data-speed="4000" data-power="40"/>
+  <rect x="52.0" y="18.0" width="8" height="8" fill="none" stroke="#ff8000" stroke-width="0.3" data-layer="C05" data-speed="4000" data-power="50"/>
+  <rect x="62.0" y="18.0" width="8" height="8" fill="none" stroke="#00e0e0" stroke-width="0.3" data-layer="C06" data-speed="4000" data-power="60"/>
+  <text x="19.5" y="33.0" text-anchor="end" font-family="Arial, sans-serif" font-size="2.7" fill="#000000">5500</text>
+  <rect x="22.0" y="28.0" width="8" height="8" fill="none" stroke="#ff00ff" stroke-width="0.3" data-layer="C07" data-speed="5500" data-power="20"/>
+  <rect x="32.0" y="28.0" width="8" height="8" fill="none" stroke="#b4b4b4" stroke-width="0.3" data-layer="C08" data-speed="5500" data-power="30"/>
+  <rect x="42.0" y="28.0" width="8" height="8" fill="none" stroke="#0000a0" stroke-width="0.3" data-layer="C09" data-speed="5500" data-power="40"/>
+  <rect x="52.0" y="28.0" width="8" height="8" fill="none" stroke="#a00000" stroke-width="0.3" data-layer="C10" data-speed="5500" data-power="50"/>
+  <rect x="62.0" y="28.0" width="8" height="8" fill="none" stroke="#00a000" stroke-width="0.3" data-layer="C11" data-speed="5500" data-power="60"/>
+  <text x="19.5" y="43.0" text-anchor="end" font-family="Arial, sans-serif" font-size="2.7" fill="#000000">7000</text>
+  <rect x="22.0" y="38.0" width="8" height="8" fill="none" stroke="#a0a000" stroke-width="0.3" data-layer="C12" data-speed="7000" data-power="20"/>
+  <rect x="32.0" y="38.0" width="8" height="8" fill="none" stroke="#c08000" stroke-width="0.3" data-layer="C13" data-speed="7000" data-power="30"/>
+  <rect x="42.0" y="38.0" width="8" height="8" fill="none" stroke="#00a0ff" stroke-width="0.3" data-layer="C14" data-speed="7000" data-power="40"/>
+  <rect x="52.0" y="38.0" width="8" height="8" fill="none" stroke="#a000a0" stroke-width="0.3" data-layer="C15" data-speed="7000" data-power="50"/>
+  <rect x="62.0" y="38.0" width="8" height="8" fill="none" stroke="#808080" stroke-width="0.3" data-layer="C16" data-speed="7000" data-power="60"/>
+  <text x="19.5" y="53.0" text-anchor="end" font-family="Arial, sans-serif" font-size="2.7" fill="#000000">8500</text>
+  <rect x="22.0" y="48.0" width="8" height="8" fill="none" stroke="#7d87b9" stroke-width="0.3" data-layer="C17" data-speed="8500" data-power="20"/>
+  <rect x="32.0" y="48.0" width="8" height="8" fill="none" stroke="#bb7784" stroke-width="0.3" data-layer="C18" data-speed="8500" data-power="30"/>
+  <rect x="42.0" y="48.0" width="8" height="8" fill="none" stroke="#4a6fe3" stroke-width="0.3" data-layer="C19" data-speed="8500" data-power="40"/>
+  <rect x="52.0" y="48.0" width="8" height="8" fill="none" stroke="#d33f6a" stroke-width="0.3" data-layer="C20" data-speed="8500" data-power="50"/>
+  <rect x="62.0" y="48.0" width="8" height="8" fill="none" stroke="#8cd78c" stroke-width="0.3" data-layer="C21" data-speed="8500" data-power="60"/>
+  <text x="19.5" y="63.0" text-anchor="end" font-family="Arial, sans-serif" font-size="2.7" fill="#000000">10000</text>
+  <rect x="22.0" y="58.0" width="8" height="8" fill="none" stroke="#f0b98d" stroke-width="0.3" data-layer="C22" data-speed="10000" data-power="20"/>
+  <rect x="32.0" y="58.0" width="8" height="8" fill="none" stroke="#f6c4e1" stroke-width="0.3" data-layer="C23" data-speed="10000" data-power="30"/>
+  <rect x="42.0" y="58.0" width="8" height="8" fill="none" stroke="#fa9ed4" stroke-width="0.3" data-layer="C24" data-speed="10000" data-power="40"/>
+  <rect x="52.0" y="58.0" width="8" height="8" fill="none" stroke="#500a78" stroke-width="0.3" data-layer="C25" data-speed="10000" data-power="50"/>
+  <rect x="62.0" y="58.0" width="8" height="8" fill="none" stroke="#b45a00" stroke-width="0.3" data-layer="C26" data-speed="10000" data-power="60"/>
+</svg>

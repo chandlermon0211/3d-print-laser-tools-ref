@@ -10,6 +10,7 @@ Zero-dependency JavaScript utilities, verified formulas, and reference tables ex
 | [`src/mvs-speed-calculator.js`](./src/mvs-speed-calculator.js) | Convert hotend Max Volumetric Speed (`mm³/s`) to max linear print speed (`mm/s`), plus polymer density length ↔ weight math | [Max Print Speed (MVS) Calculator](https://homefabguide.com/tools/max-volumetric-speed-calculator/) · [Filament Length ↔ Weight Converter](https://homefabguide.com/tools/filament-length-weight-converter/) |
 | [`data/lightburn-palette-c00-c29.json`](./data/lightburn-palette-c00-c29.json) | Official 30-layer LightBurn RGB palette (`C00` labels, `C01` frame, `C02`–`C29` unique per-cell layers) | [LightBurn Material Test Grid Generator](https://homefabguide.com/tools/lightburn-test-grid-generator/) |
 | [`docs/filament-drying-reference.md`](./docs/filament-drying-reference.md) | Manufacturer-TDS nozzle, bed, and active dryer temperatures with direct PDF/datasheet citations | [Filament Temp & Dryer Guide](https://homefabguide.com/tools/filament-temp-dryer-guide/) |
+| [`assets/`](./assets/) | Ready-to-print watertight `80 x 50 mm` Filament Swatch & Step-Gauge `.stl` (`0` non-manifold edges) + 1:1 mm `5x5` LightBurn `.svg` test grids (`C02–C26`) | [All 9 Free Maker Tools](https://homefabguide.com/tools/) |
 
 ## Quick Usage (Node 18+ or Modern Browser)
 
